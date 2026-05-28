@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['0', '1', '2', '3']
+
+roboflow:
+  workspace: school-ratfh
+  project: surgical-tools-2
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/school-ratfh/surgical-tools-2/dataset/1
